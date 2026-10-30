@@ -1,4 +1,3 @@
-<h1><strong>Office 365 Backup Retention Policy Explained</strong></h1>
 <p>Data backup and data retention are two most commonly used terms when working with Office 365. However, many times users confuse Office 365 backup retention as a single concept that simply defines the period for which Microsoft 365 data is retained.</p>
 <p>In reality, the terms backup and retention have different purposes. Microsoft 365 retention policies describe how long the data will be retained before it is permanently deleted, as defined by the organizational retention policies. It helps organizations meet strict regulations, compliance, and audits by ensuring that the data is preserved for a specific time period.</p>
 <p>Backup in Office 365 means creating separate copies of data to a safe and isolated location to allow businesses to restore data that was accidentally deleted or lost due to corruption or ransomware attacks.</p>
